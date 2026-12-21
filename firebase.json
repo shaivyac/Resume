@@ -1,5 +1,6 @@
 {
   "hosting": {
+    "site": "shaivyachandraresume",
     "public": "web",
     "ignore": [
       "firebase.json",
