@@ -114,6 +114,7 @@ h3 { font-size: 1.2rem; }
 .earlier-grid article:first-child { padding-left: 0; border-left: 0; }
 .earlier-grid h4 { margin-bottom: .35rem; font-size: .93rem; }
 .earlier-grid p { margin: 0; color: var(--muted); font-size: .82rem; }
+.earlier-grid .earlier-note { margin-top: .5rem; color: #46535e; line-height: 1.5; }
 
 .work-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
 .work-card { position: relative; padding: clamp(1.6rem, 4vw, 2.5rem); border: 1px solid var(--line); border-top: 3px solid var(--navy-800); background: rgba(255,255,255,.6); }
@@ -246,3 +247,6 @@ footer a { color: #cbd6dc; text-decoration: none; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition-duration: .01ms !important; }
 }
+
+.learned { margin-top: .7rem; color: #46535e; font-size: .9rem; line-height: 1.55; }
+.learned strong { color: var(--accent-dark); font-weight: 600; }
